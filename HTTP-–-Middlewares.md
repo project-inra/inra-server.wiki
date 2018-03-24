@@ -12,7 +12,7 @@ A middleware is a class which acts as a bridge between the initial request and t
   3. `async handle(ctx, next, ...rest);`
   4. `async after(ctx, next, ...rest);`
 
-Consider the following middleware for Koa.js:
+For example, consider the following middleware for Koa.js:
 
 ```javascript
 class AclMiddleware {
