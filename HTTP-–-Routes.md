@@ -1,4 +1,4 @@
-A router is a class which defines a group of routes under a common namespace. These routers are automatically loaded by `inra-server-http`. Additionally, we provide several decorators for faster RESTful APIs creation and middleware handling.
+A router is a class which defines a group of routes under a common namespace. Our framework automatically initialises and populates each imported router. Additionally, we provide several decorators for faster RESTful APIs creation and middleware handling.
 
 ```javascript
 import compose from "koa-compose";
