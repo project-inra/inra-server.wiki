@@ -1,15 +1,18 @@
 ### Middleware
 
-Middlewares are simple classes which defines 4 methods, executes in the same order as follows:
+A middleware is a class that acts as a bridge between the initial request and the final route which produces the response back to the user. Each middleware can implement as many methods as it needs to, but `inra-server-http` has a predefined data-flow:
+
+
+| method | Required | Description |
 
 - For Express.js
-  1. `create(application);`
+  1. `create({dependencyA, dependencyB, …});`
   2. `before(req, res, ...rest);`
   3. `handle(req, res, ...rest);`
   4. `after(req, res, ...rest);`
 
 - For Koa.js
-  1. `async create(application);`
+  1. `async create({dependencyA, dependencyB, …});`
   2. `async before(ctx, next, ...rest);`
   3. `async handle(ctx, next, ...rest);`
   4. `async after(ctx, next, ...rest);`
