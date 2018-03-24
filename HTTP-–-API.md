@@ -36,10 +36,6 @@ Imports, initialises and saves a given resource. Each resource is handled by it 
 
 ## Examples
 
-
-
-You can import it to your app for further usage using `.import(path)` method. The router will be automatically initialised and added to your application.
-
 ```javascript
 const app = new Server(config);
 
