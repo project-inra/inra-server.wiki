@@ -11,7 +11,7 @@ class SomeRouter {
   @post("/some/route", function() {
     return compose([
       this.middlewareA(),
-      this.middlewareV()
+      this.middlewareB()
     ]);
   })
   create(ctx, next) {
@@ -21,7 +21,7 @@ class SomeRouter {
   @get("/some/route/:id", function() {
     return compose([
       this.middlewareA(),
-      this.middlewareV()
+      this.middlewareB()
     ]);
   }))
   read(ctx, next) {
