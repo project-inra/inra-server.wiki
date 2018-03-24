@@ -1,3 +1,3 @@
 - [Home](home)
 - `inra-server-http`
-  - [API]([http] api)
+  - [API](inra-server-http-api)
