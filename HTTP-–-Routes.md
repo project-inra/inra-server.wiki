@@ -1,32 +1,39 @@
-### Routes
-
-Consider the following middleware for Koa.js:
-
 ```javascript
+import compose from "koa-compose";
 import {head, options, get, post, put, patch, del, all} from "inra-server-http";
 
-export class NamespaceMiddleware {
-  constructor(app) {
-      // this.models = app.models;
-      // this.middlewares = app.middlewares;
+class SomeRouter {
+  constructor({models, logger, middlewares}) {
+      this.models = models;
+      this.logger = logger;
   }
 
-  @post("/namespace", middlewareA, middlewareB)
+  @post("/some/route", function() {
+    return compose([
+      this.middlewareA(),
+      this.middlewareV()
+    ]);
+  })
   create(ctx, next) {
       // …
   }
 
-  @get("/namespace/:id", middlewareA, middlewareB)
+  @get("/some/route/:id", function() {
+    return compose([
+      this.middlewareA(),
+      this.middlewareV()
+    ]);
+  }))
   read(ctx, next) {
       // …
   }
 
-  @patch("/namespace/:id", middlewareA, middlewareB)
+  @patch("/some/route/:id")
   update(ctx, next) {
       // …
   }
 
-  @del("/namespace/:id", middlewareA, middlewareB)
+  @del("/some/route/:id")
   delete(ctx, next) {
       // …
   }
