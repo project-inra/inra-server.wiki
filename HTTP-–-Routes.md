@@ -12,6 +12,7 @@ class SomeRouter {
 
   @post("/some/route", function() {
     return compose([
+      // `this` is bound to importer middlewares
       this.middlewareA(),
       this.middlewareB()
     ]);
@@ -20,12 +21,7 @@ class SomeRouter {
       // …
   }
 
-  @get("/some/route/:id", function() {
-    return compose([
-      this.middlewareA(),
-      this.middlewareB()
-    ]);
-  }))
+  @get("/some/route/:id")
   read(ctx, next) {
       // …
   }
