@@ -1,4 +1,4 @@
-A middleware is a class which acts as a bridge between the initial request and the final route which sends a response back to the user. `inra-server-http` automatically initialises each imported middleware and populates them with requried dependencies. A typical data-flow looks as follows:
+A middleware is a class which acts as a bridge between the initial request and the final route which sends a response back to the user. Our framework automatically initialises and populates each imported middleware. A typical data-flow looks as follows:
 
 * For `Express.js`:
   1. `constructor({dependencyA, dependencyB});`
