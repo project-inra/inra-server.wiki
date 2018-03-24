@@ -3,6 +3,6 @@
 ---
 
 - `inra-server-http`
-  - [API](inra-server-http-api)
-  - [Creating routes](inra-server-http:-Routes)
-  - [Creating middlewares](inra-server-http-middlewares)
+  - [API](HTTP-–-API)
+  - [Creating routes](HTTP-–-Routes)
+  - [Creating middlewares](HTTP-–-Middlewares)
