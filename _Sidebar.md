@@ -1,5 +1,3 @@
-# `inra-server`
-
 - [Home](home)
 
 ---
