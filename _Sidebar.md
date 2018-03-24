@@ -1,4 +1,4 @@
-### `inra-server`
+# `inra-server`
 
 - [Home](home)
 
