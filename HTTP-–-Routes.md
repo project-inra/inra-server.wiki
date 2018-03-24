@@ -2,7 +2,7 @@ A router is a class which defines a group of routes under a common namespace. Th
 
 ```javascript
 import compose from "koa-compose";
-import {head, options, get, post, put, patch, del, all} from "inra-server-http";
+import {get, post, patch, del} from "inra-server-http";
 
 class SomeRouter {
   constructor({models, logger, middlewares}) {
