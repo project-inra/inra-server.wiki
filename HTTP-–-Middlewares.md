@@ -1,18 +1,15 @@
 ### Middleware
 
-A middleware is a class that acts as a bridge between the initial request and the final route which produces the response back to the user. Each middleware can implement as many methods as it needs to, but `inra-server-http` has a predefined data-flow:
+A middleware is a class which acts as a bridge between the initial request and the final route which sends a response back to the user. `inra-server-http` automatically initialises each imported middleware and populates them with requried dependencies. A typical data-flow looks as follows:
 
-
-| method | Required | Description |
-
-- For Express.js
-  1. `create({dependencyA, dependencyB, …});`
+* For `Express.js`:
+  1. `constructor({dependencyA, dependencyB});`
   2. `before(req, res, ...rest);`
   3. `handle(req, res, ...rest);`
   4. `after(req, res, ...rest);`
 
-- For Koa.js
-  1. `async create({dependencyA, dependencyB, …});`
+* For `Koa.js`:
+  1. `constructor({dependencyA, dependencyB});`
   2. `async before(ctx, next, ...rest);`
   3. `async handle(ctx, next, ...rest);`
   4. `async after(ctx, next, ...rest);`
@@ -20,9 +17,10 @@ A middleware is a class that acts as a bridge between the initial request and th
 Consider the following middleware for Koa.js:
 
 ```javascript
-export default class AclMiddleware {
-  constructor(app) {
-    this.models = app.models;
+class AclMiddleware {
+  constructor({models, logger}) {
+    this.models = models;
+    this.logger = logger;
   }
   
   async before(ctx) {
@@ -32,22 +30,13 @@ export default class AclMiddleware {
   }
   
   async handle(ctx, next, permissions) {
-    if (ctx.state.user.hasPermissions(permissions) {
+    if (ctx.state.user.hasPermissions(permissions)) {
       return next();
     }
   }
+
+  async after(ctx, next, permissions) {
+    this.logger.info("…");
+  }
 }
-```
-
-You can import it to your app for further usage using `.import(path)` method. The middleware will be automatically initialised and populated with necessary data.
-
-```javascript
-const hasPermission = app.import("./AclMiddleware");
-const {Acl} = app.middlewares;
-
-// hasPermission === Acl
-// Note that middleware names are based on class name. During the initialisation, "Middleware" suffix is deleted.
-
-router.delete("/user", hasPermission(["isAdmin"]), …);
-router.delete("/post", hasPermission(["isModerator"]), …);
 ```
