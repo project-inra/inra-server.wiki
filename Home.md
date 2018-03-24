@@ -1,1 +1,1 @@
-Welcome to the inra-server wiki!
+**Inra Server** is a set of JavaScript libraries for creating back-end solutions on a higher level of abstraction.
