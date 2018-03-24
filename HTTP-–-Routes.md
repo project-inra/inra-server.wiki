@@ -12,7 +12,7 @@ class SomeRouter {
 
   @post("/some/route", function() {
     return compose([
-      // `this` is bound to importer middlewares
+      // `this` is bound to imported middlewares
       this.middlewareA(),
       this.middlewareB()
     ]);
