@@ -1,5 +1,5 @@
 - [Home](home)
-- [A small taste](home)
+- [A small taste](home#a-small-taste-of-inra)
 - [Directory strcuture](Directory-structure)
 
 ---
