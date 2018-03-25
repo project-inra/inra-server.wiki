@@ -1,4 +1,5 @@
 - [Home](home)
+- [A small taste](home)
 - [Directory strcuture](Directory-structure)
 
 ---
