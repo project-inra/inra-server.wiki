@@ -1,5 +1,15 @@
 **Inra Server** is a set of JavaScript libraries for creating back-end solutions on a higher level of abstraction. This project is very experimental, as it brings to life patterns very rarely seen in Node.js such as _inversion of control_, _dependency injectors_, _autoloaders_.
 
+## Installation
+
+**Inra Server** is written using _ES2015 modules_. Create a custom bundle using [Rollup](https://rollupjs.org/guide/en), [Webpack](https://webpack.js.org/), or your preferred bundler. To import Inra into your ES2015 application, just import Inra modules that you need:
+
+```javascript
+import Server from "inra-server-http";
+import Socket from "inra-server-socket";
+import Container from "inra-server-container";
+```
+
 ## A small taste of Inra
 
 ### Bootstrap
