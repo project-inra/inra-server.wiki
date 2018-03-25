@@ -1,1 +1,1 @@
-**Inra Server** is a set of JavaScript libraries for creating back-end solutions on a higher level of abstraction.
+**Inra Server** is a set of JavaScript libraries for creating back-end solutions on a higher level of abstraction. This project is very experimental, as it brings to life patterns very rarely seen in Node.js such as _inversion of control_, _dependency injectors_, _autoloaders_.
