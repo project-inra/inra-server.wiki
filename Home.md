@@ -24,9 +24,10 @@ const app = new Server({
 app.setEngine(new Koa());
 app.setRouter(new Router());
 
-// Set default handlers for Middleware and Routers:
+// Set handlers for Middleware and Routers:
 app.addHandler("Middleware", Server.middlewareHandler);
 app.addHandler("Router", Server.routerHandler);
+app.addHandler("default", (resource, app) => resource(app));
 
 // Register some global middlewares:
 app.use(body());
