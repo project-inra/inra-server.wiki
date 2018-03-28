@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/jNUSw4k.png" width="100" height="100" />
+<br />
 
 - [Home](home)
 - [A small taste](home#a-small-taste-of-inra)
