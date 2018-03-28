@@ -1,3 +1,5 @@
+![Inra logo](https://avatars1.githubusercontent.com/u/31476507)
+
 - [Home](home)
 - [A small taste](home#a-small-taste-of-inra)
 - [Directory strcuture](Directory-structure)
