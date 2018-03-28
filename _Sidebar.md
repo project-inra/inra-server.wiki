@@ -9,3 +9,9 @@
 - [Importing](HTTP-–-Importing)
 - [Creating routes](HTTP-–-Routes)
 - [Creating middlewares](HTTP-–-Middlewares)
+
+---
+
+##### » [`inra-server-container`](/project-inra/inra-server/tree/master/packages/inra-server-container)
+- [API](Container-–-API)
+- [Extending](Container-–-Extending)
