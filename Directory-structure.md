@@ -15,6 +15,7 @@ We strongly encourage you to follow the directory structure described below:
 │       ├── services/
 │       ├── models/
 │       ├── routes/
+│       ├── errors/
 │       ├── auths/
 │       └── utils/
 └── server.js
