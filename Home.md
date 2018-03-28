@@ -39,9 +39,9 @@ app.logger = logger;
 
 // Load all the components automatically:
 try {
-  load(resolve(__dirname, "api/middlewares"), src => app.import(src));
-  load(resolve(__dirname, "api/routes"), src => app.import(src));
-  load(resolve(__dirname, "api/stuff"), src => app.import(src));
+  load("api/middlewares", src => app.import(src));
+  load("api/routes", src => app.import(src));
+  load("api/stuff", src => app.import(src));
 } catch (error) {
   logger.error(error);
 }
