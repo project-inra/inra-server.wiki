@@ -1,4 +1,4 @@
-![Inra logo](https://avatars1.githubusercontent.com/u/31476507)
+<img src="https://i.imgur.com/jNUSw4k.png" width="100" height="100" />
 
 - [Home](home)
 - [A small taste](home#a-small-taste-of-inra)
