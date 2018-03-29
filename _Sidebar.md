@@ -15,6 +15,14 @@
 
 ---
 
+**» [`inra-server-error`](/project-inra/inra-server/tree/master/packages/inra-server-error)**
+
+- [API](Error-–-API)
+- [Creating errors](Error-–-Creation)
+- [Defining handlers](Error-–-Definition)
+
+---
+
 **» [`inra-server-container`](/project-inra/inra-server/tree/master/packages/inra-server-container)**
 
 - [API](Container-–-API)
