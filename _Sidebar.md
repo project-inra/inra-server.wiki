@@ -27,3 +27,11 @@
 
 - [API](Container-–-API)
 - [Extending](Container-–-Extending)
+
+---
+
+**» [`inra-server-sequelize`](/project-inra/inra-server/tree/master/packages/inra-server-sequelize)**
+
+- [API](Sequelize-–-API)
+- [Loading models](Sequelize-–-Loading models)
+- [Creating models](Sequelize-–-Creating models)
